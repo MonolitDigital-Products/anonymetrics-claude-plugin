@@ -1,0 +1,15 @@
+{
+  "name": "anonymetrics",
+  "description": "Official Anonymetrics plugin for Claude: cookieless EU web analytics.",
+  "owner": {
+    "name": "Monolit Digital",
+    "url": "https://www.anonymetrics.io"
+  },
+  "plugins": [
+    {
+      "name": "anonymetrics",
+      "source": "./",
+      "description": "Cookieless EU web analytics from Anonymetrics in Claude: reports, goals, Core Web Vitals, audits, uptime, Search Console and pixel installation."
+    }
+  ]
+}

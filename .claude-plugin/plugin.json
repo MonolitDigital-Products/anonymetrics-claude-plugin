@@ -1,0 +1,25 @@
+{
+  "name": "anonymetrics",
+  "version": "1.0.0",
+  "description": "Cookieless EU web analytics from Anonymetrics in Claude: reports, period comparisons, sources and pages, goals and events, Core Web Vitals, audits, uptime and Search Console, plus pixel installation.",
+  "author": {
+    "name": "Monolit Digital",
+    "url": "https://www.anonymetrics.io"
+  },
+  "homepage": "https://www.anonymetrics.io",
+  "repository": "https://github.com/MonolitDigital-Products/anonymetrics-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "analytics",
+    "web-analytics",
+    "cookieless",
+    "privacy",
+    "gdpr",
+    "seo",
+    "search-console",
+    "core-web-vitals",
+    "uptime",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://www.anonymetrics.io/politica-de-privacidad"
+}
